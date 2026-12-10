@@ -1,4 +1,4 @@
-# Lab 14 – Networking Banking Application
+# Lab 15 – Networking Banking Application Extention
 
 CPE-2600 Systems Programming, Section 111 – Logan Amar
 
